@@ -1,0 +1,1 @@
+https://note.mu/philosophy728/n/n32a10214d359
